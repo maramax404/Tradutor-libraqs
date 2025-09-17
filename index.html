@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradutor de Libras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tradutor de Frases para Libras</h1>
+        <textarea id="fraseInput" placeholder="Digite sua frase aqui..."></textarea>
+        <button id="traduzirBtn"><img src="imagens/traduzir.png" alt=""></button>
+        <div id="videoContainer">
+        </div>
+    </div>
+    
+    <div vw class="enabled">
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

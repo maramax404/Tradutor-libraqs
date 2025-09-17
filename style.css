@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+
+    /* Propriedades para centralizar o botão */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: none;
+    margin-bottom: 20px;
+}
+
+#traduzirBtn {
+    /* Define o fundo do botão como transparente */
+    background-color: transparent;
+    border: none;
+    padding: 0; /* Remove o padding padrão do botão */
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#traduzirBtn:hover {
+    transform: scale(1.05);
+}
+
+/* Garante que a imagem dentro do botão não tenha fundo */
+#traduzirBtn img {
+    background-color: transparent;
+    border: none;
+}
+
+#videoContainer {
+    margin-top: 30px;
+}
